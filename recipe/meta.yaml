@@ -3,7 +3,7 @@
 
 package:
   name: r-forestly
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 06e0ac869905ded0aad949a1d2e373b04daa22dea379b2739329ce1acb2568a2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
